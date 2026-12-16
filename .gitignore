@@ -1,0 +1,22 @@
+# 依存パッケージ (npm install で再生成)
+node_modules/
+
+# 実行時に作られるデータ (個人情報・パスワードを含むので絶対にコミットしない)
+data/*.json
+!data/data.example.json
+data/*.txt
+data/private/*
+!data/private/.htaccess
+!data/private/index.php
+!data/private/resume-sample.pdf
+
+# アップロードされたファイル
+uploads/img/*
+uploads/files/*
+
+# OS / エディタ
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

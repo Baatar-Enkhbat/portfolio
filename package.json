@@ -1,0 +1,25 @@
+{
+  "name": "portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "build": "tailwindcss -i assets/src/app.css -o assets/css/app.css --minify",
+    "watch": "tailwindcss -i assets/src/app.css -o assets/css/app.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "@tailwindcss/typography": "^0.5.20",
+    "tailwindcss": "^4.3.5"
+  },
+  "type": "module",
+  "overrides": {
+    "postcss-selector-parser": "^6.1.5"
+  }
+}

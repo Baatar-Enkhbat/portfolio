@@ -1,0 +1,119 @@
+/* =========================================================
+   Tailwind CSS v4 — CSS-first 設定 (tailwind.config.js 不要)
+   ビルド: npm run build  →  assets/css/app.css
+   ========================================================= */
+@import "tailwindcss" source(none);
+@plugin "@tailwindcss/typography";
+
+/* スキャン対象 (新しいフォルダを作ったらここに追加) */
+@source "../../*.php";
+@source "../../components";
+@source "../../admin";
+@source "../js";
+
+/* ダークモード: <html class="dark"> で切替 */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ---------- デザイントークン (色・フォントはここだけ変更すればOK) ---------- */
+@theme {
+  --font-sans: "Inter", "Noto Sans JP", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-ink-950: #05070d;
+  --color-ink-900: #0a0e17;
+  --color-ink-800: #111726;
+  --color-ink-700: #1a2236;
+
+  --color-brand-300: #7dd3fc;
+  --color-brand-400: #38bdf8;
+  --color-brand-500: #0ea5e9;
+  --color-brand-600: #0284c7;
+
+  --animate-blob: blob 14s ease-in-out infinite;
+  --animate-blink: blink 1s step-end infinite;
+  --animate-floaty: floaty 6s ease-in-out infinite;
+
+  @keyframes blob {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    33% { transform: translate(30px, -40px) scale(1.1); }
+    66% { transform: translate(-20px, 20px) scale(.95); }
+  }
+  @keyframes blink { 50% { opacity: 0; } }
+  @keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+}
+
+/* ---------- ベース ---------- */
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; -webkit-tap-highlight-color: transparent; color-scheme: light; }
+  html.dark { color-scheme: dark; }
+  body { @apply bg-slate-50 text-slate-700 antialiased dark:bg-ink-950 dark:text-slate-300; }
+  ::selection { @apply bg-brand-400/30; }
+  button:not(:disabled), [role="button"] { cursor: pointer; }
+}
+
+/* ---------- 再利用コンポーネント (@utility なので hover: / md: なども使用可) ---------- */
+@utility container-x { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+@utility section { @apply py-20 sm:py-28; }
+@utility eyebrow { @apply font-mono text-xs font-medium tracking-[.2em] text-brand-600 uppercase dark:text-brand-400; }
+@utility h2 { @apply mt-3 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-white; }
+@utility card { @apply rounded-2xl border border-slate-200 bg-white/80 shadow-xs backdrop-blur dark:border-white/10 dark:bg-ink-800/60; }
+
+@utility btn {
+  @apply inline-flex shrink-0 items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold whitespace-nowrap transition
+         focus-visible:ring-2 focus-visible:ring-brand-400 focus-visible:outline-hidden disabled:opacity-50;
+}
+@utility btn-primary { @apply btn bg-slate-900 text-white hover:bg-slate-700 dark:bg-brand-400 dark:text-ink-950 dark:hover:bg-brand-300; }
+@utility btn-ghost { @apply btn border border-slate-300 text-slate-700 hover:bg-slate-100 dark:border-white/15 dark:text-slate-200 dark:hover:bg-white/5; }
+@utility btn-danger { @apply btn bg-rose-600 text-white hover:bg-rose-500; }
+@utility btn-sm { @apply px-3 py-1.5; }
+
+@utility input {
+  @apply w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 outline-hidden transition
+         placeholder:text-slate-400 focus:border-brand-500 focus:ring-2 focus:ring-brand-400/30
+         dark:border-white/10 dark:bg-ink-900 dark:text-white;
+}
+@utility label { @apply mb-1.5 block text-xs font-semibold text-slate-600 dark:text-slate-400; }
+@utility chip { @apply inline-flex items-center rounded-md border border-slate-200 bg-slate-100 px-2 py-0.5 font-mono text-[11px] text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300; }
+@utility nav-link {
+  @apply rounded-lg px-3 py-2 text-sm font-medium text-slate-600 transition hover:text-slate-900 dark:text-slate-400 dark:hover:text-white;
+  &[aria-current="true"] { @apply text-slate-900 dark:text-white; }
+}
+@utility icon-btn {
+  @apply grid size-10 place-items-center rounded-xl border border-slate-200 text-slate-600 transition
+         hover:border-brand-400 hover:text-brand-600 disabled:pointer-events-none disabled:opacity-30 dark:border-white/10 dark:text-slate-300 dark:hover:text-brand-300;
+}
+@utility filter-btn {
+  @apply rounded-full border border-slate-200 px-4 py-1.5 text-sm font-medium transition hover:border-brand-400 dark:border-white/10;
+  &[aria-pressed="true"] { @apply border-slate-900 bg-slate-900 text-white dark:border-brand-400 dark:bg-brand-400 dark:text-ink-950; }
+}
+@utility menu-item { @apply flex items-center gap-2 rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-white/5; }
+@utility grid-bg {
+  background-image: linear-gradient(to right, rgb(100 116 139 / .12) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgb(100 116 139 / .12) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse at center, #000 30%, transparent 75%);
+}
+@utility text-gradient { @apply bg-linear-to-r from-brand-500 via-violet-500 to-emerald-400 bg-clip-text text-transparent; }
+
+/* ---------- アニメーション ---------- */
+.reveal { opacity: 0; translate: 0 24px; transition: opacity .7s ease, translate .7s cubic-bezier(.2,.7,.2,1); }
+.reveal.in { opacity: 1; translate: none; }
+.bar-fill { width: 0; transition: width 1.4s cubic-bezier(.2,.7,.2,1); }
+
+/* カレンダー */
+.cal-day.today { @apply bg-brand-500 font-bold text-white dark:bg-brand-400 dark:text-ink-950; }
+.cal-day.has-post::after { content: ""; @apply absolute bottom-1 left-1/2 size-1 -translate-x-1/2 rounded-full bg-violet-500; }
+.cal-day.today.has-post::after { @apply bg-white; }
+
+/* Popover (ネイティブ API) のフェード */
+[popover] { opacity: 0; transition: opacity .15s, display .15s allow-discrete, overlay .15s allow-discrete; }
+[popover]:popover-open { opacity: 1; }
+@starting-style { [popover]:popover-open { opacity: 0; } }
+
+/* テーマ切替 (View Transitions API) */
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .35s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal, .bar-fill { transition: none; }
+  .animate-blob, .animate-floaty { animation: none; }
+}

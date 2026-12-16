@@ -1,0 +1,342 @@
+{
+    "settings": {
+        "site_title": "Your Name — Portfolio",
+        "meta_description": "Webエンジニアのポートフォリオ。実績、スキル、経歴、ブログを掲載しています。",
+        "timezone": "Asia/Tokyo",
+        "clock_label": "Tokyo, JP",
+        "sections": [
+            {
+                "key": "hero",
+                "enabled": true
+            },
+            {
+                "key": "about",
+                "enabled": true
+            },
+            {
+                "key": "skills",
+                "enabled": true
+            },
+            {
+                "key": "projects",
+                "enabled": true
+            },
+            {
+                "key": "experience",
+                "enabled": true
+            },
+            {
+                "key": "blog",
+                "enabled": true
+            },
+            {
+                "key": "contact",
+                "enabled": true
+            }
+        ]
+    },
+    "profile": {
+        "name": "Your Name",
+        "name_en": "Your Name",
+        "title": "Full-Stack Web Engineer",
+        "roles": [
+            "Full-Stack Engineer",
+            "Frontend Developer",
+            "PHP / JavaScript",
+            "UI を大切にするエンジニア"
+        ],
+        "tagline": "ユーザーにとって使いやすく、チームにとって保守しやすいWebアプリケーションを作ることが得意です。設計から実装、運用まで一貫して担当してきました。",
+        "bio": "Web制作会社で3年間、PHP・JavaScriptを用いた業務システムやコーポレートサイトの開発に携わってきました。\nフロントエンドではパフォーマンスとアクセシビリティを、バックエンドではセキュアで読みやすいコードを意識しています。\n現在は、より大きなプロダクトに長期的に関われる環境を探しています。",
+        "location": "東京都",
+        "email": "hello@example.com",
+        "avatar": "",
+        "resume": "data/private/resume-sample.pdf",
+        "available": true,
+        "available_text": "転職活動中 — お気軽にご連絡ください",
+        "contact_text": "採用のご相談・カジュアル面談のご依頼など、お気軽にご連絡ください。通常2営業日以内にご返信します。",
+        "resume_members_only": true
+    },
+    "stats": [
+        {
+            "id": "a1b2c3",
+            "label": "実務経験",
+            "value": 3,
+            "suffix": " (年)"
+        },
+        {
+            "id": "a1b2c4",
+            "label": "完了プロジェクト",
+            "value": 24,
+            "suffix": ""
+        },
+        {
+            "id": "a1b2c5",
+            "label": "GitHub コミット",
+            "value": 1200,
+            "suffix": "+"
+        },
+        {
+            "id": "a1b2c6",
+            "label": "保有資格",
+            "value": 2,
+            "suffix": ""
+        }
+    ],
+    "skills": [
+        {
+            "id": "b00001",
+            "name": "JavaScript",
+            "category": "Frontend",
+            "level": 90
+        },
+        {
+            "id": "b00002",
+            "name": "HTML / CSS",
+            "category": "Frontend",
+            "level": 95
+        },
+        {
+            "id": "b00003",
+            "name": "Tailwind CSS",
+            "category": "Frontend",
+            "level": 85
+        },
+        {
+            "id": "b00004",
+            "name": "TypeScript",
+            "category": "Frontend",
+            "level": 70
+        },
+        {
+            "id": "b00005",
+            "name": "PHP",
+            "category": "Backend",
+            "level": 85
+        },
+        {
+            "id": "b00006",
+            "name": "MySQL",
+            "category": "Backend",
+            "level": 75
+        },
+        {
+            "id": "b00007",
+            "name": "Laravel",
+            "category": "Backend",
+            "level": 65
+        },
+        {
+            "id": "b00008",
+            "name": "Git / GitHub",
+            "category": "Tools",
+            "level": 85
+        },
+        {
+            "id": "b00009",
+            "name": "Docker",
+            "category": "Tools",
+            "level": 60
+        },
+        {
+            "id": "b00010",
+            "name": "Figma",
+            "category": "Tools",
+            "level": 70
+        }
+    ],
+    "projects": [
+        {
+            "id": "c00001",
+            "title": "在庫管理システム",
+            "category": "Webアプリ",
+            "date": "2026-06-01",
+            "description": "中小企業向けの在庫・発注管理システム。バーコード読み取り、CSV入出力、権限管理を実装し、棚卸し作業時間を約40%削減。",
+            "tags": [
+                "PHP",
+                "MySQL",
+                "JavaScript",
+                "Tailwind"
+            ],
+            "image": "",
+            "url": "https://example.com",
+            "github": "https://github.com/",
+            "featured": true
+        },
+        {
+            "id": "c00002",
+            "title": "飲食店予約サイト",
+            "category": "Webサイト",
+            "date": "2025-11-15",
+            "description": "リアルタイム空席表示とメール通知付きの予約サイト。モバイルファーストで設計し、予約完了率が向上。",
+            "tags": [
+                "JavaScript",
+                "PHP",
+                "PHPMailer"
+            ],
+            "image": "",
+            "url": "https://example.com",
+            "github": "",
+            "featured": true
+        },
+        {
+            "id": "c00003",
+            "title": "タスク管理 SPA",
+            "category": "Webアプリ",
+            "date": "2025-04-10",
+            "description": "ドラッグ&ドロップ対応のカンバン型タスク管理アプリ。ローカル保存とダークモードに対応。",
+            "tags": [
+                "TypeScript",
+                "Vanilla JS",
+                "CSS"
+            ],
+            "image": "",
+            "url": "",
+            "github": "https://github.com/",
+            "featured": false
+        },
+        {
+            "id": "c00004",
+            "title": "コーポレートサイト リニューアル",
+            "category": "Webサイト",
+            "date": "2024-09-01",
+            "description": "製造業のコーポレートサイトを全面リニューアル。Lighthouseスコアを全項目90以上に改善。",
+            "tags": [
+                "HTML",
+                "Tailwind",
+                "WordPress"
+            ],
+            "image": "",
+            "url": "https://example.com",
+            "github": "",
+            "featured": false
+        },
+        {
+            "id": "c00005",
+            "title": "Slack 勤怠Bot",
+            "category": "ツール",
+            "date": "2024-03-20",
+            "description": "Slackのスラッシュコマンドで出退勤を記録し、月次レポートを自動生成する社内ツール。",
+            "tags": [
+                "PHP",
+                "Slack API",
+                "Cron"
+            ],
+            "image": "",
+            "url": "",
+            "github": "https://github.com/",
+            "featured": false
+        }
+    ],
+    "experience": [
+        {
+            "id": "d00001",
+            "type": "work",
+            "title": "Webエンジニア",
+            "org": "株式会社サンプル",
+            "start": "2023.04",
+            "end": "",
+            "description": "業務システム・Webサイトの設計〜開発〜運用を担当。チームリーダーとして3名のメンバーのコードレビューも担当。",
+            "skills": [
+                "PHP",
+                "JavaScript",
+                "MySQL",
+                "AWS"
+            ]
+        },
+        {
+            "id": "d00002",
+            "type": "work",
+            "title": "フロントエンド開発 (インターン)",
+            "org": "スタートアップ株式会社",
+            "start": "2022.06",
+            "end": "2023.03",
+            "description": "React を用いた管理画面の開発、UI改善を担当。",
+            "skills": [
+                "React",
+                "CSS"
+            ]
+        },
+        {
+            "id": "d00003",
+            "type": "education",
+            "title": "情報工学科 卒業",
+            "org": "サンプル大学",
+            "start": "2019.04",
+            "end": "2023.03",
+            "description": "Webアプリケーションとヒューマンインタフェースを専攻。",
+            "skills": []
+        }
+    ],
+    "posts": [
+        {
+            "id": "e00001",
+            "title": "PHPMailer で安全にお問い合わせフォームを作る",
+            "slug": "phpmailer-contact-form",
+            "date": "2026-11-02",
+            "tags": [
+                "PHP",
+                "セキュリティ"
+            ],
+            "excerpt": "CSRF対策、ハニーポット、レート制限まで含めた実践的なお問い合わせフォームの作り方を解説します。",
+            "cover": "",
+            "content": "## はじめに\n\nお問い合わせフォームはシンプルに見えて、**スパム**や**ヘッダーインジェクション**など注意点が多い機能です。\n\n## ポイント\n\n- CSRF トークンを必ず検証する\n- ハニーポットで bot を弾く\n- 送信間隔を制限する\n\n```php\nif (!csrf_check()) {\n    json_out(['ok' => false], 419);\n}\n```\n\n> メール送信に失敗してもメッセージは保存しておくと安心です。",
+            "published": true,
+            "members_only": false
+        },
+        {
+            "id": "e00002",
+            "title": "Tailwind CSS でダークモードを実装する",
+            "slug": "tailwind-dark-mode",
+            "date": "2026-10-18",
+            "tags": [
+                "CSS",
+                "Tailwind"
+            ],
+            "excerpt": "class 戦略とlocalStorageを使って、ちらつきのないダークモード切替を実装する方法。",
+            "cover": "",
+            "content": "## darkMode: 'class'\n\n`tailwind.config.js` で `darkMode: 'class'` を設定し、`<html>` に `dark` クラスを付け外しします。\n\n## ちらつき対策\n\n`<head>` 内でテーマを即時適用するのがコツです。",
+            "published": true,
+            "members_only": false
+        },
+        {
+            "id": "e00003",
+            "title": "転職活動で意識したポートフォリオの作り方",
+            "slug": "portfolio-tips",
+            "date": "2026-09-30",
+            "tags": [
+                "キャリア"
+            ],
+            "excerpt": "採用担当者に「会ってみたい」と思ってもらうためのポートフォリオ設計について。",
+            "cover": "",
+            "content": "## 実績は「課題 → 解決 → 結果」で書く\n\n何を作ったかだけでなく、**どんな課題を、どう解決し、どんな結果が出たか**を書くと伝わりやすくなります。",
+            "published": true,
+            "members_only": true
+        }
+    ],
+    "socials": [
+        {
+            "id": "f00001",
+            "name": "GitHub",
+            "icon": "github",
+            "url": "https://github.com/"
+        },
+        {
+            "id": "f00002",
+            "name": "LinkedIn",
+            "icon": "linkedin",
+            "url": "https://www.linkedin.com/"
+        },
+        {
+            "id": "f00003",
+            "name": "X",
+            "icon": "x",
+            "url": "https://x.com/"
+        },
+        {
+            "id": "f00004",
+            "name": "Email",
+            "icon": "mail",
+            "url": "mailto:hello@example.com"
+        }
+    ]
+}
